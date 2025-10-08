@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seeded
+
+# Runtime data
+.DS_Store
+*.sqlite
+*.sqlite3
+*.db
+
+# Build output
+dist/
+build/
+
+# Optional: Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Optional: Testing
+coverage/
+.nyc_output/
+
+# Optional: Temporary files
+tmp/
+temp/
